@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GWS - Global Web Solution Agency</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+    background:#0a192f;
+    color:white;
+}
+
+nav h1{
+    font-size:22px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+    background-size:cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h2{
+    font-size:45px;
+}
+
+.hero span{
+    color:#00c9ff;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#00c9ff;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+/* SERVICES */
+.services{
+    padding:60px 50px;
+    text-align:center;
+}
+
+.services h2{
+    margin-bottom:30px;
+}
+
+.service-box{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:300px;
+    margin:15px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+/* PORTFOLIO */
+.portfolio{
+    padding:60px;
+    background:#eef3f8;
+    text-align:center;
+}
+
+.portfolio img{
+    width:300px;
+    margin:10px;
+    border-radius:10px;
+}
+
+/* REVIEWS */
+.reviews{
+    padding:60px;
+    text-align:center;
+}
+
+.review-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.review{
+    background:white;
+    padding:20px;
+    margin:15px;
+    width:300px;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* CONTACT */
+.contact{
+    padding:60px;
+    background:#0a192f;
+    color:white;
+    text-align:center;
+}
+
+.whatsapp{
+    margin-top:15px;
+    font-size:20px;
+    color:#00ff88;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#020c1b;
+    color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>GWS Agency</h1>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h2>Welcome To <span>GWS - Global Web Solution</span></h2>
+        <p>We Provide SF Automation, Web Development & Digital Marketing Services</p>
+        <a href="#contact" class="btn">Get Started</a>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+    <h2>Our Services</h2>
+    <div class="service-box">
+        <div class="card">
+            <h3>SF Automation</h3>
+            <p>Advanced automation solutions to grow your business efficiently.</p>
+        </div>
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Modern, responsive and professional websites for global clients.</p>
+        </div>
+        <div class="card">
+            <h3>Digital Marketing</h3>
+            <p>Grow your brand with SEO, Ads and social media marketing.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio">
+    <h2>Our Portfolio</h2>
+    <img src="https://via.placeholder.com/300x200">
+    <img src="https://via.placeholder.com/300x200">
+    <img src="https://via.placeholder.com/300x200">
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+    <h2>Client Reviews</h2>
+    <div class="review-box">
+        <div class="review">
+            <p>"Amazing service! Highly recommended for UK clients."</p>
+            <h4>- John (UK)</h4>
+        </div>
+        <div class="review">
+            <p>"Professional team, delivered on time. Best for USA projects."</p>
+            <h4>- Michael (USA)</h4>
+        </div>
+        <div class="review">
+            <p>"Affordable and high quality work. Great experience."</p>
+            <h4>- David</h4>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>We offer premium services for USA & UK clients at affordable monthly rates.</p>
+    <div class="whatsapp">WhatsApp: 03410507243</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 GWS - Global Web Solution Agency</p>
+</footer>
+
+</body>
+</html>
